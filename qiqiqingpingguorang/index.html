@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琪棋青苹果_琪棋青苹果品牌故事_青苹果生活方式</title>
+<meta name="description" content="琪棋青苹果品牌官网，讲述青苹果从果园到餐桌的故事，分享青翠酸甜的青苹果生活方式、产地风土、精选产品与品牌新闻。">
+<meta name="keywords" content="琪棋青苹果,青苹果,青苹果品牌,青苹果生活方式,青苹果果园">
+<link rel="canonical" href="https://www.qiqiqingpingguo.com/">
+<meta property="og:title" content="琪棋青苹果_琪棋青苹果品牌故事_青苹果生活方式">
+<meta property="og:description" content="琪棋青苹果品牌官网，讲述青苹果从果园到餐桌的故事，分享青翠酸甜的青苹果生活方式与精选产品。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "琪棋青苹果",
+  "description": "琪棋青苹果是一个专注青苹果风土、风味与生活方式的品牌，致力于把青翠酸甜的青苹果带给更多家庭。",
+  "url": "https://www.qiqiqingpingguo.com/",
+  "logo": "https://www.qiqiqingpingguo.com/logo.png",
+  "sameAs": ["https://www.qiqiqingpingguo.com/about"]
+}
+</script>
+<style>
+  :root{
+    --green-900:#0f3b2e;
+    --green-700:#1c6b4c;
+    --green-500:#3e9e6d;
+    --green-200:#bfe6d1;
+    --green-50:#eefaf3;
+    --lime:#a7d94b;
+    --ink:#16211c;
+    --ink-soft:#41564b;
+    --line:#d9e7df;
+    --paper:#f7fbf8;
+    --card:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(15,59,46,.08);
+    --shadow-hover:0 18px 44px rgba(15,59,46,.16);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--green-700);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--green-900);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--lime);outline-offset:2px;border-radius:6px}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+  .section{padding:clamp(48px,7vw,88px) 0}
+  h1,h2,h3{line-height:1.25;margin:0 0 .5em;color:var(--green-900);letter-spacing:.5px}
+  h1{font-size:clamp(1.9rem,4.4vw,3.1rem)}
+  h2{font-size:clamp(1.5rem,3vw,2.15rem)}
+  h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+  p{margin:0 0 1em}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.18em;
+    color:var(--green-700);background:var(--green-50);
+    border:1px solid var(--green-200);border-radius:999px;
+    padding:.3em 1em;margin-bottom:1em;font-weight:600;
+  }
+  .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:62ch}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(247,251,248,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.22rem;color:var(--green-900);letter-spacing:.06em}
+  .logo .dot{width:26px;height:26px;border-radius:50%;background:linear-gradient(140deg,var(--lime),var(--green-500));box-shadow:inset 0 -4px 8px rgba(15,59,46,.25);position:relative;flex:none}
+  .logo .dot::after{content:"";position:absolute;top:-6px;right:-2px;width:10px;height:8px;background:var(--green-700);border-radius:60% 10% 60% 10%;transform:rotate(-18deg)}
+  .logo:hover{text-decoration:none}
+  nav.primary ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;margin:0;padding:0;align-items:center}
+  nav.primary a{padding:6px 2px;font-size:.95rem;color:var(--ink-soft);font-weight:500;border-bottom:2px solid transparent}
+  nav.primary a:hover,nav.primary a:focus-visible{color:var(--green-900);border-bottom-color:var(--lime);text-decoration:none}
+  .nav-toggle{
+    display:none;background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:8px 10px;cursor:pointer;color:var(--green-900);font-weight:600;
+  }
+  @media (max-width:860px){
+    .nav-toggle{display:inline-flex;align-items:center;gap:6px}
+    nav.primary{
+      position:absolute;left:0;right:0;top:100%;
+      background:var(--card);border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .32s ease;
+      box-shadow:var(--shadow);
+    }
+    nav.primary.open{max-height:340px}
+    nav.primary ul{flex-direction:column;align-items:stretch;gap:0;padding:8px 0}
+    nav.primary a{display:block;padding:12px clamp(16px,4vw,32px);border-bottom:1px solid var(--line)}
+  }
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(167,217,75,.24),transparent 60%),
+    linear-gradient(180deg,var(--green-50),var(--paper));}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(40px,7vw,84px) 0}
+  @media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  .hero h1 span{color:var(--green-700)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;justify-content:center;
+    padding:.78em 1.5em;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  }
+  .btn-primary{background:var(--green-700);color:#fff;box-shadow:0 8px 20px rgba(28,107,76,.3)}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--green-900);color:#fff;transform:translateY(-2px);text-decoration:none}
+  .btn-ghost{background:var(--card);color:var(--green-700);border-color:var(--green-200)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--green-500);transform:translateY(-2px);text-decoration:none}
+  .hero-figure{position:relative}
+  .hero-figure img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+  .hero-badge{
+    position:absolute;left:-10px;bottom:-18px;background:var(--card);
+    border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);
+    font-size:.85rem;color:var(--ink-soft);max-width:230px;
+  }
+  .hero-badge strong{display:block;color:var(--green-700);font-size:1.5rem;line-height:1.1}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px;padding-top:24px;border-top:1px dashed var(--green-200)}
+  .hero-stats div strong{display:block;font-size:1.45rem;color:var(--green-700);line-height:1.2}
+  .hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* Cards / grid */
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(20px,3vw,28px);box-shadow:0 2px 10px rgba(15,59,46,.04);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--green-200)}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px)}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,26px)}
+  @media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+  .icon-chip{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:var(--green-50);border:1px solid var(--green-200);margin-bottom:14px;font-size:1.3rem}
+
+  /* Story split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,60px);align-items:center}
+  @media (max-width:900px){.split{grid-template-columns:1fr}}
+  .split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+  .fact-list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+  .fact-list li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+  .fact-list b{color:var(--green-900);flex:none}
+
+  /* Filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+  .chip{
+    border:1px solid var(--green-200);background:var(--card);color:var(--ink-soft);
+    padding:.45em 1.1em;border-radius:999px;font-size:.86rem;cursor:pointer;font-weight:600;
+    transition:all .2s ease;
+  }
+  .chip:hover{border-color:var(--green-500);color:var(--green-900)}
+  .chip.active{background:var(--green-700);border-color:var(--green-700);color:#fff}
+  .product-card img{aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-bottom:14px}
+  .product-card .tag{font-size:.75rem;font-weight:700;color:var(--green-700);background:var(--green-50);border:1px solid var(--green-200);border-radius:999px;padding:.2em .8em;display:inline-block;margin-bottom:8px}
+  .product-card p{font-size:.9rem;color:var(--ink-soft);margin:0}
+  .no-result{padding:28px;text-align:center;color:var(--ink-soft);border:1px dashed var(--green-200);border-radius:var(--radius);display:none}
+  .no-result.show{display:block}
+
+  /* Search */
+  .search-box{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0}
+  .search-box input{
+    flex:1 1 220px;min-width:0;padding:.72em 1.1em;border-radius:999px;
+    border:1px solid var(--line);background:var(--card);font-size:.95rem;color:var(--ink);
+  }
+  .search-box input:focus{outline:none;border-color:var(--green-500);box-shadow:0 0 0 4px rgba(62,158,109,.14)}
+  .hint{font-size:.85rem;color:var(--ink-soft);margin-top:10px}
+
+  /* Timeline */
+  .timeline{list-style:none;margin:26px 0 0;padding:0;position:relative}
+  .timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--green-200)}
+  .timeline li{position:relative;padding:0 0 24px 40px}
+  .timeline li::before{
+    content:"";position:absolute;left:2px;top:7px;width:16px;height:16px;border-radius:50%;
+    background:var(--card);border:3px solid var(--green-500);
+  }
+  .timeline .year{font-weight:800;color:var(--green-700);font-size:.9rem;letter-spacing:.06em}
+  .timeline p{margin:.2em 0 0;font-size:.94rem;color:var(--ink-soft)}
+
+  /* Quote */
+  .quote-band{background:linear-gradient(135deg,var(--green-900),var(--green-700));color:#eaf7ef;border-radius:26px;padding:clamp(28px,5vw,54px);position:relative;overflow:hidden}
+  .quote-band h2{color:#fff}
+  .quote-band p{color:#cfe9da;max-width:70ch}
+  .quote-band .quote{font-size:clamp(1.1rem,2vw,1.4rem);font-weight:600;color:#fff;border-left:3px solid var(--lime);padding-left:18px;margin:18px 0}
+  .quote-band .qmeta{font-size:.86rem;color:#a9d3be}
+
+  /* FAQ */
+  details.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0;margin-bottom:12px;overflow:hidden;transition:border-color .2s ease}
+  details.faq[open]{border-color:var(--green-200);box-shadow:var(--shadow)}
+  details.faq summary{
+    cursor:pointer;list-style:none;padding:16px 20px;font-weight:700;color:var(--green-900);
+    display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:.98rem;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-size:1.3rem;color:var(--green-500);transition:transform .2s ease;line-height:1}
+  details.faq[open] summary::after{content:"–"}
+  details.faq .faq-body{padding:0 20px 18px;color:var(--ink-soft);font-size:.94rem}
+
+  /* Comments */
+  .comment{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .avatar{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--green-500)}
+  .comment:nth-child(2n) .avatar{background:var(--green-700)}
+  .comment:last-child{border-bottom:none}
+  .comment .meta{font-size:.78rem;color:var(--ink-soft)}
+  .comment p{margin:.25em 0 0;font-size:.94rem}
+  .action-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .mini-btn{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    border-radius:999px;padding:.35em .95em;font-size:.8rem;cursor:pointer;font-weight:600;
+    transition:all .2s ease;display:inline-flex;align-items:center;gap:6px;
+  }
+  .mini-btn:hover{border-color:var(--green-500);color:var(--green-900)}
+  .mini-btn.liked{background:var(--green-50);border-color:var(--green-500);color:var(--green-700)}
+  .mini-btn.saved{background:var(--green-700);border-color:var(--green-700);color:#fff}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--green-900);color:#fff;padding:.75em 1.4em;border-radius:999px;
+    font-size:.88rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+    transition:opacity .25s ease,transform .25s ease;z-index:200;max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Footer */
+  footer.site{background:var(--green-900);color:#c9e5d7;padding:clamp(40px,6vw,64px) 0 28px;margin-top:20px}
+  footer.site h3{color:#fff;font-size:1.02rem;margin-bottom:14px}
+  footer.site a{color:#c9e5d7}
+  footer.site a:hover,footer.site a:focus-visible{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,36px)}
+  @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+  .foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:20px;font-size:.82rem;color:#9fc4b1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+  .foot-logo{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;font-size:1.15rem;margin-bottom:12px}
+  .foot-logo .dot{width:24px;height:24px;border-radius:50%;background:linear-gradient(140deg,var(--lime),var(--green-500))}
+
+  /* Back to top */
+  #backTop{
+    position:fixed;right:20px;bottom:22px;z-index:90;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--green-200);background:var(--card);color:var(--green-700);
+    font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  }
+  #backTop.show{opacity:1;pointer-events:auto}
+  #backTop:hover{transform:translateY(-3px);background:var(--green-50)}
+
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="琪棋青苹果首页">
+      <span class="dot" aria-hidden="true"></span>琪棋青苹果
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单 ☰</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#flavor">风味解析</a></li>
+        <li><a href="#products">精选产品</a></li>
+        <li><a href="#life">青苹果生活</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">青翠 · 酸甜 · 日常</span>
+        <h1 id="hero-title">琪棋青苹果，让一口清脆回到<span>生活本味</span></h1>
+        <p class="lead">琪棋青苹果从果园的风土出发，把青苹果的青翠色泽、清亮酸度与回甘尾韵带进城市厨房与办公桌面。我们相信，好的青苹果不需要过多修饰，咬下去的那声脆响，就是最诚实的介绍。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">看看精选青苹果</a>
+          <a class="btn btn-ghost" href="#story">读品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>青苹果种植与选果经验</span></div>
+          <div><strong>6 大</strong><span>青苹果风味档案</span></div>
+          <div><strong>3 道</strong><span>人工分选与糖酸检测</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?auto=format&fit=crop&w=980&q=70" alt="琪棋青苹果果园里挂满枝头的青苹果，果皮青翠带自然光泽" width="980" height="735" loading="eager">
+        <figcaption class="hero-badge"><strong>青苹果</strong>清晨采摘，当日进入分选线，保留清脆口感。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <span class="eyebrow">品牌故事</span>
+      <h2 id="story-title">一颗琪棋青苹果，走过四季的风与光</h2>
+      <div class="split">
+        <div>
+          <p class="lead">琪棋青苹果的品牌起点并不宏大，只是一片被山风穿过的青苹果园，以及一位坚持“等它自己成熟”的种植者。我们花了很长时间才明白，青苹果的性格不是酸，而是清亮——它把光线、雨水和昼夜温差都记在果肉的纹理里。</p>
+          <p>从春季疏花、夏季控梢，到秋季分批采摘，琪棋青苹果把每一个环节拆开来看。果园坚持生草栽培，让土壤保持松软透气；采前进行糖酸比抽样，只有酸度明快、甜度收得住的果子，才会被贴上琪棋青苹果的标签。我们不追求一口甜到底，而是希望咬开之后，先有清亮的酸，再有慢慢升起的甘。</p>
+          <ul class="fact-list">
+            <li><b>风土</b><span>海拔较高、日照充足、昼夜温差明显的山地果园，是青苹果积累风味的基础。</span></li>
+            <li><b>分选</b><span>按果径、色泽、糖酸比三线并行分选，让不同口感的青苹果各归其位。</span></li>
+            <li><b>新鲜</b><span>采摘后快速预冷，缩短从枝头到餐桌的时间，保住那口清脆。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=900&q=70" alt="琪棋青苹果种植者手捧刚采摘的青苹果，果面带有清晨露水的痕迹" width="900" height="720" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- FLAVOR -->
+  <section class="section" id="flavor" aria-labelledby="flavor-title" style="background:linear-gradient(180deg,var(--paper),var(--green-50));">
+    <div class="wrap">
+      <span class="eyebrow">风味解析</span>
+      <h2 id="flavor-title">琪棋青苹果的六个风味关键词</h2>
+      <p class="lead">青苹果的风味并不是单一维度。我们用可感知的词汇描述它，让每一次挑选都更有依据，也让青苹果在日常搭配里更容易被理解。</p>
+      <div class="grid-3" style="margin-top:26px;">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🍏</div>
+          <h3>清亮酸度</h3>
+          <p>入口的第一感受是明亮的酸，像清晨的空气。它不尖锐，而是把后续的甜味衬得更清楚。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🌿</div>
+          <h3>青草气息</h3>
+          <p>靠近果皮闻，会有一丝青草与嫩叶的清香，这是青苹果区别于红苹果的辨识度所在。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">💧</div>
+          <h3>多汁脆感</h3>
+          <p>果肉紧实、汁水充足，咬合时能听到清晰的脆响，适合直接鲜食，也适合切片入沙拉。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🍯</div>
+          <h3>回甘尾韵</h3>
+          <p>咽下之后，舌根慢慢泛起柔和的甘甜，不浓烈，却让人想再咬第二口。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🌤️</div>
+          <h3>日照香气</h3>
+          <p>充足日照让果皮带上温暖的果香，切开后香气向上走，适合搭配清淡茶饮。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">❄️</div>
+          <h3>冷脆口感</h3>
+          <p>冷藏后食用，酸度更集中、脆感更明显，是夏季与午后办公时段的清爽选择。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section" id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <span class="eyebrow">精选产品</span>
+      <h2 id="products-title">按口感挑一颗属于你的青苹果</h2>
+      <p class="lead">琪棋青苹果把青苹果按酸度、脆度与香气分为不同系列。你可以按偏好筛选，也可以直接搜索系列名称，看看哪一颗更合口味。</p>
+
+      <div class="search-box" role="search">
+        <label class="sr-only" for="productSearch">搜索青苹果系列</label>
+        <input id="productSearch" type="search" placeholder="搜索：清脆、酸甜、果香、礼盒……" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按口感筛选青苹果系列">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="crisp">清脆系</button>
+        <button class="chip" data-filter="sweet">酸甜系</button>
+        <button class="chip" data-filter="aroma">果香系</button>
+        <button class="chip" data-filter="gift">礼盒装</button>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card product-card" data-cat="crisp" data-keywords="清脆 鲜食 青苹果">
+          <img src="https://images.unsplash.com/photo-1579613832125-5d34a13ffe2a?auto=format&fit=crop&w=720&q=70" alt="琪棋青苹果清脆系青苹果堆叠摆放，果皮青绿有光泽" width="720" height="540" loading="lazy">
+          <span class="tag">清脆系</span>
+          <h3>清晨脆·青苹果</h3>
+          <p>酸度明亮、果肉紧实，适合直接鲜食或切片配酸奶，是琪棋青苹果最受欢迎的日常款。</p>
+        </article>
+        <article class="card product-card" data-cat="sweet" data-keywords="酸甜 平衡 青苹果">
+          <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?auto=format&fit=crop&w=720&q=70" alt="琪棋青苹果酸甜系青苹果切面展示，果肉细腻多汁" width="720" height="540" loading="lazy">
+          <span class="tag">酸甜系</span>
+          <h3>半山酸甜·青苹果</h3>
+          <p>酸与甜收得更平衡，入口柔和，回甘清楚，适合对酸度敏感又喜欢青苹果香气的人。</p>
+        </article>
+        <article class="card product-card" data-cat="aroma" data-keywords="果香 香气 青苹果">
+          <img src="https://images.unsplash.com/photo-1601593346740-925612772716?auto=format&fit=crop&w=720&q=70" alt="琪棋青苹果果香系青苹果带叶摆放，空气中有青草香气" width="720" height="540" loading="lazy">
+          <span class="tag">果香系</span>
+          <h3>青草香·青苹果</h3>
+          <p>果皮香气突出，青草与嫩叶气息明显，适合搭配清淡茶饮，也适合做冷萃与果水。</p>
+        </article>
+        <article class="card product-card" data-cat="gift" data-keywords="礼盒 青苹果 送礼">
+          <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=720&q=70" alt="琪棋青苹果礼盒装青苹果整齐排列于纸盒中，适合节庆送礼" width="720" height="540" loading="lazy">
+          <span class="tag">礼盒装</span>
+          <h3>青翠礼盒·青苹果</h3>
+          <p>精选果径均匀的青苹果，配可回收纸盒与风味卡片，适合探访、节庆与企业伴手礼。</p>
+        </article>
+        <article class="card product-card" data-cat="crisp" data-keywords="冷脆 冷藏 青苹果">
+          <img src="https://images.unsplash.com/photo-1584306670957-acf935f5033c?auto=format&fit=crop&w=720&q=70" alt="琪棋青苹果冷脆系青苹果冷藏后表面凝结细密水珠" width="720" height="540" loading="lazy">
+          <span class="tag">清脆系</span>
+          <h3>冷脆·青苹果</h3>
+          <p>冷藏后风味更集中，脆感清晰，适合夏季午后、运动后与需要提神的时刻。</p>
+        </article>
+        <article class="card product-card" data-cat="sweet" data-keywords="轻食 沙拉 青苹果">
+          <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=720&q=70" alt="琪棋青苹果与蔬菜搭配的青苹果沙拉轻食摆盘" width="720" height="540" loading="lazy">
+          <span class="tag">酸甜系</span>
+          <h3>沙拉搭档·青苹果</h3>
+          <p>果肉不易氧化、切片后保持清爽，是青苹果沙拉、三明治与轻食餐盒的稳定搭档。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的青苹果系列，换个关键词试试，比如“清脆”或“礼盒”。</p>
+    </div>
+  </section>
+
+  <!-- LIFE -->
+  <section class="section" id="life" aria-labelledby="life-title" style="background:var(--green-50);">
+    <div class="wrap">
+      <span class="eyebrow">青苹果生活</span>
+      <h2 id="life-title">把青苹果放进一天里的几个时刻</h2>
+      <p class="lead">青苹果不只是水果，它也可以是一种清爽的生活节奏。从早餐到夜读，琪棋青苹果整理了几种不费力的日常搭配方式。</p>
+      <div class="grid-2" style="margin-top:26px;">
+        <article class="card">
+          <h3>早晨 · 一片青苹果配温水</h3>
+          <p>起床后先喝一杯温水，再切几片琪棋青苹果。清亮的酸度能唤醒味觉，也让早餐不至于过甜。如果时间宽裕，把青苹果片铺在全麦面包上，撒一点肉桂粉，就是一份简单的手作早餐。</p>
+        </article>
+        <article class="card">
+          <h3>午后 · 冷萃青苹果果水</h3>
+          <p>把青苹果切薄片，与薄荷叶、冷水一起冷藏两小时，得到一杯清香果水。青苹果的青草气息在低温下更清楚，适合替代含糖饮料，也适合会议桌上慢慢喝。</p>
+        </article>
+        <article class="card">
+          <h3>傍晚 · 青苹果沙拉餐</h3>
+          <p>青苹果切丁，与生菜、坚果、少量奶酪拌在一起，淋上橄榄油与柠檬汁。酸甜的青苹果能平衡坚果的油脂感，让轻食餐也有满足感。</p>
+        </article>
+        <article class="card">
+          <h3>夜读 · 青苹果与热茶</h3>
+          <p>晚间不适合太甜的点心，一颗琪棋青苹果配一杯淡茶刚刚好。清脆的咬合感让人清醒，酸度又不会给身体太多负担。</p>
+        </article>
+      </div>
+
+      <div class="quote-band" style="margin-top:40px;">
+        <h2>我们如何理解青苹果</h2>
+        <p class="quote">“青苹果的好，不在第一口的甜，而在第二口还愿意咬下去。”</p>
+        <p class="qmeta">—— 琪棋青苹果品牌团队，记录于一次秋季风味评审</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <span class="eyebrow">品牌动态</span>
+      <h2 id="news-title">琪棋青苹果的近期记录</h2>
+      <ul class="timeline">
+        <li>
+          <span class="year">2026 · 冬</span>
+          <p>完成新一轮青苹果糖酸比抽样，清脆系与酸甜系的分级标准进一步细化，消费者反馈将纳入下一季选果。</p>
+        </li>
+        <li>
+          <span class="year">2026 · 秋</span>
+          <p>琪棋青苹果礼盒装上线可回收纸盒方案，减少一次性塑料使用，同步更新风味卡片与食用建议。</p>
+        </li>
+        <li>
+          <span class="year">2026 · 夏</span>
+          <p>冷脆青苹果系列在多个城市完成试销，冷藏后食用成为夏季主要推荐方式，复购反馈集中在外脆与清香。</p>
+        </li>
+        <li>
+          <span class="year">2026 · 春</span>
+          <p>果园生草栽培面积进一步扩大，土壤松软度与保水性得到改善，为青苹果根系提供更稳定的生长环境。</p>
+        </li>
+        <li>
+          <span class="year">2025 · 冬</span>
+          <p>琪棋青苹果首次发布风味档案，用清亮酸度、青草气息、回甘尾韵等关键词描述青苹果口感。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ + comments -->
+  <section class="section" id="faq" aria-labelledby="faq-title" style="background:linear-gradient(180deg,var(--green-50),var(--paper));">
+    <div class="wrap">
+      <div class="grid-2" style="align-items:start;gap:clamp(24px,4vw,48px);">
+        <div>
+          <span class="eyebrow">常见问题</span>
+          <h2 id="faq-title">关于琪棋青苹果</h2>
+          <details class="faq" open>
+            <summary>琪棋青苹果和普通青苹果有什么区别？</summary>
+            <div class="faq-body">琪棋青苹果更强调分选与风味描述。我们按果径、色泽和糖酸比进行分级，并用清亮酸度、青草气息等关键词标注口感，方便你按偏好挑选，而不是只凭外观判断。</div>
+          </details>
+          <details class="faq">
+            <summary>青苹果一定要冷藏吗？</summary>
+            <div class="faq-body">冷藏能让酸度更集中、脆感更明显，但不是必须。室温阴凉处短期存放即可；若喜欢冷脆口感，食用前冷藏两小时左右更合适。</div>
+          </details>
+          <details class="faq">
+            <summary>青苹果适合做沙拉吗？</summary>
+            <div class="faq-body">适合。青苹果果肉紧实、酸甜平衡，切片后与生菜、坚果、奶酪搭配都不抢味。切好后可淋少量柠檬汁，保持色泽清爽。</div>
+          </details>
+          <details class="faq">
+            <summary>礼盒装青苹果如何保存和送礼？</summary>
+            <div class="faq-body">礼盒装建议置于阴凉通风处，避免挤压。作为伴手礼时，可搭配风味卡片说明食用建议，让收礼的人也知道怎样吃到青苹果最好的状态。</div>
+          </details>
+        </div>
+
+        <div>
+          <span class="eyebrow">读者反馈</span>
+          <h2>他们这样描述琪棋青苹果</h2>
+          <div class="card" style="padding:clamp(18px,3vw,26px);">
+            <article class="comment">
+              <div class="avatar" aria-hidden="true">林</div>
+              <div>
+                <div class="meta">林女士 · 青苹果沙拉爱好者</div>
+                <p>“第一次买清脆系，切开以后香气很明显，做沙拉不用加太多酱汁。”</p>
+                <div class="action-row">
+                  <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="count">28</span></button>
+                  <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+                </div>
+              </div>
+            </article>
+            <article class="comment">
+              <div class="avatar" aria-hidden="true">周</div>
+              <div>
+                <div class="meta">周先生 · 办公室常备</div>
+                <p>“午后有点困的时候吃一颗冷脆青苹果，酸得很清醒，比甜饮料舒服。”</p>
+                <div class="action-row">
+                  <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="count">41</span></button>
+                  <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+                </div>
+              </div>
+            </article>
+            <article class="comment">
+              <div class="avatar" aria-hidden="true">许</div>
+              <div>
+                <div class="meta">许同学 · 礼盒购买者</div>
+                <p>“青翠礼盒送人很清爽，风味卡片写得很实用，对方还来问哪里买。”</p>
+                <div class="action-row">
+                  <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="count">17</span></button>
+                  <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+                </div>
+              </div>
+            </article>
+            <div class="action-row" style="margin-top:18px;">
+              <button class="mini-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+              <button class="mini-btn" id="shareBtn" type="button">📣 分享给朋友</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true"></span>琪棋青苹果</div>
+        <p style="font-size:.9rem;color:#b7d8c7;max-width:32ch;">琪棋青苹果，专注青苹果的风土、风味与日常搭配，把清亮酸甜带回生活里。</p>
+      </div>
+      <div>
+        <h3>了解品牌</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#flavor">风味解析</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>选购与搭配</h3>
+        <ul>
+          <li><a href="#products">精选青苹果</a></li>
+          <li><a href="#life">青苹果生活</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>琪棋青苹果品牌团队</li>
+          <li>服务时间：09:00–18:00</li>
+          <li>反馈邮箱：hello@qiqiqingpingguo.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 琪棋青苹果 · 保留所有权利</span>
+      <span>青苹果 · 清亮酸甜 · 日常搭配</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  primaryNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Product filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product-card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('productSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){ noResult.classList.add('show'); } else { noResult.classList.remove('show'); }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      if((searchInput.value || '').trim() === ''){
+        showToast('输入“清脆”“礼盒”或“沙拉”等关键词试试');
+      }
+    });
+  }
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* Like / save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏这条青苹果反馈' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制，欢迎分享琪棋青苹果'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，欢迎分享琪棋青苹果');
+        }).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  }
+
+  /* Share */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: '琪棋青苹果',
+          text: '青苹果的风土、风味与日常搭配',
+          url: window.location.href
+        }).catch(function(){});
+      } else {
+        showToast('可复制本页链接，分享给喜欢青苹果的朋友');
+      }
+    });
+  }
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
